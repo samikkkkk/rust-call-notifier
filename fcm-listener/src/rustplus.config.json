@@ -1,0 +1,13 @@
+{
+  "fcm_credentials": {
+    "gcm": {
+      "androidId": "5459840394186589581",
+      "securityToken": "1202229918952722013"
+    },
+    "fcm": {
+      "token": "cy0C0r7cMVk:APA91bEu0RdgRKpuwuX4HouIuHAC9N8FLchdDPQHSQbPmhWObdJ2VXxGQ8Y5Co19KsUb0gTqg7qaZi-Z8lYVJMLeMlj6HDBBBlTbiH4fDxyKoF_tgPmVaHY"
+    }
+  },
+  "expo_push_token": "ExponentPushToken[DYFhqZAHFIoljlFU622Jg7]",
+  "rustplus_auth_token": "eyJzdGVhbUlkIjoiNzY1NjExOTk4MDY3Mzc4NzgiLCJ2ZXJzaW9uIjowLCJpc3MiOjE3OTIzNDQyODMsImV4cCI6MTc5MzU1Mzg4M30=.3WS87Vn/pb9yet/fU14Ii2dcMFgiFYg5idfrIQhKXO7acopkkF7KcQkwh0mSDznjsL2t6IhO2XYRxwFPhnDmAA=="
+}

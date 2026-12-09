@@ -1,0 +1,6 @@
+fastapi[standard]==0.156.2
+kurigram==2.2.26
+py-tgcalls==3.0.0
+pydantic-settings==2.16.1
+python-dotenv==1.2.4
+loguru==0.7.3

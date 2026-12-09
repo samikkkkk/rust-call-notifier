@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  api_service:
+    build:
+      context: ./api-service
+    ports:
+      - "127.0.0.1:6742:6742"
+    env_file:
+      - .env  
+    environment:
+      - API_ID=${API_ID}
+      - API_HASH=${API_HASH}
+      - TARGET_USERNAME=${TARGET_USERNAME}
+      - TARGET_ID=${TARGET_ID}
+      - ENABLE_PROXY=${ENABLE_PROXY}
+      - PROXY_SERVER=${PROXY_SERVER}
+      - PROXY_PORT=${PROXY_PORT}
+      - PROXY_SECRET=${PROXY_SECRET}
+    restart: always
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+
+  fcm-listener:
+    build:
+      context: ./fcm-listener
+    environment:
+      - API_URL=http://api_service:6742
+    restart: always
+    depends_on:
+      - api_service
